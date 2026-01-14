@@ -1,0 +1,888 @@
+/* ============================================
+   CSS Reset & Base Styles
+   ============================================ */
+
+/* Light CSS reset for modern browsers */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Smooth scrolling for anchor links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Base typography and layout */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #ffffff;
+}
+
+/* ============================================
+   Typography
+   ============================================ */
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ============================================
+   Header & Navigation
+   ============================================ */
+
+/* Sticky header with shadow */
+header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* Navigation container - centered with max-width */
+nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Company logo styling */
+.logo a {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #7C3AED;
+    transition: opacity 0.3s ease;
+}
+
+.logo a:hover {
+    opacity: 0.8;
+}
+
+/* Navigation links container */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+/* Navigation link styling */
+.nav-links a {
+    color: #333;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a:focus {
+    color: #7C3AED;
+    outline: none;
+}
+
+/* Active navigation link state */
+.nav-links a.active {
+    color: #7C3AED;
+    font-weight: 600;
+}
+
+/* ============================================
+   Main Content
+   ============================================ */
+
+main {
+    min-height: calc(100vh - 200px);
+}
+
+/* ============================================
+   Hero Section
+   ============================================ */
+
+.hero {
+    background: linear-gradient(135deg, #7C3AED 0%, #8B5CF6 100%);
+    color: #ffffff;
+    padding: 6rem 2rem;
+    text-align: center;
+}
+
+/* Hero heading - large, white text */
+.hero h1 {
+    color: #ffffff;
+    margin-bottom: 1.5rem;
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    opacity: 0.95;
+}
+
+/* Call-to-action button */
+.cta-button {
+    background-color: #ffffff;
+    color: #7C3AED;
+    border: none;
+    padding: 1rem 2.5rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: inline-block;
+    text-align: center;
+}
+
+.cta-button:hover,
+.cta-button:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    outline: none;
+}
+
+.cta-button:active {
+    transform: translateY(0);
+}
+
+/* ============================================
+   Home Page Summary Sections
+   ============================================ */
+
+.home-summary {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+}
+
+.home-summary:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+.home-summary h2 {
+    color: #7C3AED;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+}
+
+.summary-text {
+    color: #666;
+    line-height: 1.8;
+    font-size: 1.05rem;
+    margin-bottom: 1rem;
+    text-align: center;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.summary-intro {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 2.5rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.summary-link {
+    display: inline-block;
+    color: #7C3AED;
+    font-weight: 600;
+    text-decoration: none;
+    margin-top: 2rem;
+    transition: color 0.3s ease;
+    text-align: center;
+    width: 100%;
+    text-align: center;
+    display: block;
+}
+
+.summary-link:hover,
+.summary-link:focus {
+    color: #8B5CF6;
+    outline: none;
+}
+
+/* Services Grid for Home Page */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+/* Contact Preview */
+.contact-preview {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 8px;
+    margin: 2rem auto;
+    max-width: 600px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contact-preview p {
+    margin-bottom: 1rem;
+    color: #666;
+    line-height: 1.8;
+}
+
+.contact-preview strong {
+    color: #333;
+}
+
+.contact-preview a {
+    color: #7C3AED;
+    transition: color 0.3s ease;
+}
+
+.contact-preview a:hover {
+    color: #8B5CF6;
+}
+
+.contact-summary .cta-button {
+    margin-top: 1.5rem;
+}
+
+/* ============================================
+   Services Section
+   ============================================ */
+
+.services {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 5rem 2rem;
+}
+
+.services h1,
+.services h2 {
+    text-align: center;
+    color: #7C3AED;
+    margin-bottom: 3rem;
+}
+
+.section-intro {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 3rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Individual service card */
+.service-item {
+    background-color: #f8f9fa;
+    padding: 2rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    border-left: 4px solid #7C3AED;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-item:hover,
+.service-item:focus-within {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.service-item h3 {
+    color: #7C3AED;
+    margin-bottom: 1rem;
+}
+
+.service-item p {
+    color: #666;
+    line-height: 1.8;
+}
+
+/* ============================================
+   Page Sections (About, Portfolio, Contact)
+   ============================================ */
+
+.page-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 5rem 2rem;
+}
+
+.section-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.page-section h1 {
+    color: #7C3AED;
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2.5rem;
+}
+
+.page-section h2 {
+    color: #7C3AED;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+.content-block {
+    margin-bottom: 3rem;
+}
+
+.content-block p {
+    color: #666;
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+.values-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.values-list li {
+    padding: 0.75rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+    color: #666;
+    line-height: 1.8;
+}
+
+.values-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #7C3AED;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* Portfolio Items */
+.portfolio-item {
+    background-color: #f8f9fa;
+    padding: 2rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    border-left: 4px solid #7C3AED;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.portfolio-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.portfolio-item h2 {
+    color: #7C3AED;
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+.portfolio-meta {
+    color: #888;
+    font-style: italic;
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+}
+
+.portfolio-item p {
+    color: #666;
+    line-height: 1.8;
+}
+
+/* Contact Section */
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-top: 3rem;
+}
+
+.contact-info {
+    background-color: #f8f9fa;
+    padding: 2rem;
+    border-radius: 8px;
+    border-left: 4px solid #7C3AED;
+}
+
+.contact-info h2 {
+    color: #7C3AED;
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+}
+
+.contact-info address {
+    font-style: normal;
+}
+
+.contact-info p {
+    color: #666;
+    margin-bottom: 1rem;
+    line-height: 1.8;
+}
+
+.contact-info strong {
+    color: #333;
+}
+
+.contact-info a {
+    color: #7C3AED;
+    transition: color 0.3s ease;
+}
+
+.contact-info a:hover {
+    color: #8B5CF6;
+}
+
+/* Contact Form */
+.contact-form-container {
+    background-color: #f8f9fa;
+    padding: 2rem;
+    border-radius: 8px;
+    border-left: 4px solid #7C3AED;
+}
+
+.contact-form-container h2 {
+    color: #7C3AED;
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #333;
+    font-weight: 500;
+}
+
+.required {
+    color: #7C3AED;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-family: inherit;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #7C3AED;
+    box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.contact-form .cta-button {
+    align-self: flex-start;
+    margin-top: 0.5rem;
+}
+
+/* ============================================
+   Footer
+   ============================================ */
+
+footer {
+    background-color: #5B21B6;
+    color: #ffffff;
+    margin-top: 4rem;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 200px;
+    text-align: left;
+}
+
+.footer-section h3 {
+    color: #ffffff;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.footer-section h4 {
+    color: #ffffff;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.footer-section p {
+    color: #ecf0f1;
+    margin-bottom: 0.5rem;
+    line-height: 1.6;
+}
+
+.footer-section address {
+    font-style: normal;
+}
+
+/* Footer links */
+.footer-section a {
+    color: #ecf0f1;
+    transition: color 0.3s ease;
+}
+
+.footer-section a:hover,
+.footer-section a:focus {
+    color: #8B5CF6;
+    outline: none;
+}
+
+.footer-bottom {
+    background-color: #4C1D95;
+    padding: 1.5rem 2rem;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-bottom p {
+    color: #bdc3c7;
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* ============================================
+   Responsive Design
+   ============================================ */
+
+/* Tablet Devices (768px - 1024px) */
+@media (max-width: 1024px) {
+    nav {
+        padding: 1rem 1.5rem;
+    }
+
+    .nav-links {
+        gap: 1.5rem;
+    }
+
+    .hero {
+        padding: 4rem 2rem;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .services {
+        padding: 4rem 1.5rem;
+    }
+
+    .home-summary {
+        padding: 3.5rem 1.5rem;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+    }
+}
+
+/* Mobile Devices (up to 768px) */
+@media (max-width: 768px) {
+    /* Navigation Bar - Mobile */
+    nav {
+        flex-direction: column;
+        gap: 1.5rem;
+        padding: 1rem;
+    }
+
+    .logo a {
+        font-size: 1.25rem;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 0.75rem;
+        text-align: center;
+        width: 100%;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 0.75rem;
+        border-radius: 5px;
+        transition: background-color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+        background-color: #f0f0f0;
+    }
+
+    /* Typography - Mobile */
+    h1 {
+        font-size: 1.75rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    h3 {
+        font-size: 1.25rem;
+    }
+
+    /* Hero Section - Mobile */
+    .hero {
+        padding: 3rem 1.5rem;
+    }
+
+    .hero h1 {
+        font-size: 1.75rem;
+        margin-bottom: 1rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+        line-height: 1.6;
+    }
+
+    .cta-button {
+        padding: 0.875rem 2rem;
+        font-size: 1rem;
+        width: 100%;
+        max-width: 300px;
+    }
+
+    /* Services Section - Mobile */
+    .services {
+        padding: 3rem 1rem;
+    }
+
+    .services h2 {
+        margin-bottom: 2rem;
+        font-size: 1.5rem;
+    }
+
+    .service-item {
+        padding: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .service-item h3 {
+        font-size: 1.25rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .service-item p {
+        font-size: 0.95rem;
+        line-height: 1.7;
+    }
+
+    /* Home Summary Sections - Mobile */
+    .home-summary {
+        padding: 3rem 1rem;
+    }
+
+    .home-summary h2 {
+        font-size: 1.75rem;
+    }
+
+    .summary-text,
+    .summary-intro {
+        font-size: 1rem;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .contact-preview {
+        padding: 1.5rem;
+    }
+
+    /* Page Sections - Mobile */
+    .page-section {
+        padding: 3rem 1rem;
+    }
+
+    .page-section h1 {
+        font-size: 1.75rem;
+    }
+
+    .section-intro {
+        font-size: 1rem;
+    }
+
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .contact-info,
+    .contact-form-container {
+        padding: 1.5rem;
+    }
+
+    /* Footer - Mobile */
+    .footer-content {
+        flex-direction: column;
+        padding: 2rem 1rem;
+        text-align: center;
+    }
+
+    .footer-section {
+        text-align: center;
+        margin-bottom: 1.5rem;
+    }
+
+    .footer-section:last-child {
+        margin-bottom: 0;
+    }
+
+    .footer-bottom {
+        padding: 1rem;
+        font-size: 0.85rem;
+    }
+}
+
+/* Small Mobile Devices (up to 480px) */
+@media (max-width: 480px) {
+    nav {
+        padding: 0.75rem;
+    }
+
+    .logo a {
+        font-size: 1.1rem;
+    }
+
+    .hero {
+        padding: 2.5rem 1rem;
+    }
+
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero-subtitle {
+        font-size: 0.95rem;
+    }
+
+    .services {
+        padding: 2.5rem 1rem;
+    }
+
+    .service-item {
+        padding: 1.25rem;
+    }
+
+    .service-item h3 {
+        font-size: 1.1rem;
+    }
+
+    .service-item p {
+        font-size: 0.9rem;
+    }
+
+    .home-summary {
+        padding: 2.5rem 1rem;
+    }
+
+    .home-summary h2 {
+        font-size: 1.5rem;
+    }
+
+    .summary-text,
+    .summary-intro {
+        font-size: 0.95rem;
+    }
+
+    .page-section {
+        padding: 2.5rem 1rem;
+    }
+
+    .page-section h1 {
+        font-size: 1.5rem;
+    }
+
+    .contact-info,
+    .contact-form-container {
+        padding: 1.25rem;
+    }
+
+    .footer-content {
+        padding: 1.5rem 1rem;
+    }
+
+    .footer-section h3 {
+        font-size: 1.25rem;
+    }
+
+    .footer-section h4 {
+        font-size: 1.1rem;
+    }
+
+    .footer-bottom {
+        padding: 0.875rem 1rem;
+        font-size: 0.8rem;
+    }
+}
+
